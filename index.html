@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Firebase | Backend sin fricción</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- ========== HEADER ========== -->
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="#" class="logo" aria-label="Firebase inicio">
+        <span class="logo-mark">🔥</span>
+        <span class="logo-text">Fire<span>base</span></span>
+      </a>
+
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#que-es">¿Qué es?</a></li>
+          <li><a href="#que-hacer">¿Qué puedes hacer?</a></li>
+          <li><a href="#tecnologias">Tecnologías</a></li>
+          <li><a href="#requisitos">Requisitos</a></li>
+          <li><a href="#requisitos" class="nav-cta">Empezar →</a></li>
+        </ul>
+      </nav>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== HERO ========== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="blob blob--1"></div>
+      <div class="blob blob--2"></div>
+      <div class="blob blob--3"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-badge">
+            <span class="dot"></span>
+            Backend as a Service de Google
+          </div>
+
+          <h1 id="hero-title">
+            Tu backend,<br />
+            <span class="accent">sin servidores.</span>
+          </h1>
+
+          <p>
+            Firebase es la plataforma de Google que te da base de datos en
+            tiempo real, autenticación, hosting, funciones serverless y
+            analíticas. Todo listo para que te enfoques en lo que importa:
+            <strong>construir tu producto</strong>.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#que-es" class="btn btn-primary">
+              Descubrir Firebase
+              <span aria-hidden="true">↓</span>
+            </a>
+            <a href="#tecnologias" class="btn btn-ghost">
+              Ver tecnologías compatibles
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="cube-scene">
+            <div class="cube">
+              <div class="cube-face">⚡</div>
+              <div class="cube-face">🔐</div>
+              <div class="cube-face">📦</div>
+              <div class="cube-face">🚀</div>
+              <div class="cube-face">📊</div>
+              <div class="cube-face">☁️</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ¿QUÉ ES FIREBASE? ========== -->
+    <section class="section" id="que-es" aria-labelledby="que-es-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">01 · La plataforma</span>
+          <h2 id="que-es-title">¿Qué es Firebase?</h2>
+          <p>
+            Firebase es una plataforma de desarrollo de aplicaciones
+            <strong>Backend-as-a-Service (BaaS)</strong> creada por Google. Te
+            permite construir apps web, móviles y de otro tipo sin tener que
+            administrar servidores ni infraestructura.
+          </p>
+        </div>
+
+        <div class="what-grid">
+          <div class="what-card reveal">
+            <h3>Google detrás, tú al frente</h3>
+            <p>
+              Firebase se apoya en la infraestructura de Google Cloud y escala
+              automáticamente. Ofrece servicios como bases de datos NoSQL en
+              tiempo real, autenticación de usuarios, almacenamiento de
+              archivos, hosting, funciones serverless y herramientas de
+              analítica y monetización.
+            </p>
+            <p>
+              Nació en 2011 y Google la adquirió en 2014. Hoy es una de las
+              plataformas BaaS más usadas del mundo, con más de
+              <strong>3 millones de aplicaciones</strong> que confían en ella.
+            </p>
+          </div>
+
+          <div class="stat-stack reveal">
+            <div class="stat">
+              <span class="stat-number" data-count="3">0</span>
+              <span class="stat-label">millones de apps<br />en Firebase</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-count="2014">0</span>
+              <span class="stat-label">año en que Google<br />adquirió Firebase</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-count="6">0</span>
+              <span class="stat-label">plataformas oficiales:<br />Web, iOS, Android…</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ¿QUÉ PUEDES HACER? ========== -->
+    <section class="section" id="que-hacer" aria-labelledby="que-hacer-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">02 · Servicios clave</span>
+          <h2 id="que-hacer-title">¿Qué puedes hacer con Firebase?</h2>
+          <p>
+            Firebase cubre el ciclo completo de tu app: desde la base de datos
+            hasta el despliegue. Estos son algunos de sus servicios más
+            potentes.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon">🗄️</div>
+            <h4>Cloud Firestore</h4>
+            <p>
+              Base de datos NoSQL flexible y escalable. Sincroniza datos en
+              tiempo real entre clientes y ofrece soporte offline para que tu
+              app siga funcionando sin conexión.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">🔐</div>
+            <h4>Authentication</h4>
+            <p>
+              Sistema de autenticación listo para usar: email/contraseña,
+              teléfono, Google, Facebook, Twitter, GitHub y más. Gestiona
+              usuarios sin escribir backend.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">⚡</div>
+            <h4>Cloud Functions</h4>
+            <p>
+              Framework serverless para ejecutar código backend en respuesta a
+              eventos de Firebase o peticiones HTTPS. Escala automáticamente y
+              pagas solo por uso.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">🌐</div>
+            <h4>Hosting</h4>
+            <p>
+              Alojamiento para apps web estáticas y dinámicas con CDN global,
+              HTTPS automático y despliegue en segundos desde la CLI.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">📦</div>
+            <h4>Cloud Storage</h4>
+            <p>
+              Almacenamiento de archivos (imágenes, vídeos, documentos) con
+              escalabilidad de Google Cloud y reglas de seguridad integradas.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">📊</div>
+            <h4>Analytics & Crashlytics</h4>
+            <p>
+              Mide el comportamiento de tus usuarios, rastrea fallos en tiempo
+              real y toma decisiones basadas en datos sin esfuerzo extra.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TECNOLOGÍAS Y FRAMEWORKS ========== -->
+    <section class="section" id="tecnologias" aria-labelledby="tech-title">
+      <div class="container">
+        <div class="tech-section reveal">
+          <span class="section-label">03 · Compatibilidad</span>
+          <h2 id="tech-title">Tecnologías y frameworks</h2>
+          <p style="max-width: 620px; color: var(--ink-soft); margin-top: 10px">
+            Firebase ofrece SDKs oficiales para múltiples plataformas y
+            librerías comunitarias para integrarse con los frameworks más
+            populares.
+          </p>
+
+          <div class="tech-cloud">
+            <span class="tech-pill"><span class="dot"></span>JavaScript (Web)</span>
+            <span class="tech-pill"><span class="dot"></span>React</span>
+            <span class="tech-pill"><span class="dot"></span>Angular</span>
+            <span class="tech-pill"><span class="dot"></span>Vue</span>
+            <span class="tech-pill"><span class="dot"></span>React Native</span>
+            <span class="tech-pill"><span class="dot"></span>Flutter</span>
+            <span class="tech-pill"><span class="dot"></span>Swift (iOS)</span>
+            <span class="tech-pill"><span class="dot"></span>Kotlin / Android</span>
+            <span class="tech-pill"><span class="dot"></span>Unity</span>
+            <span class="tech-pill"><span class="dot"></span>C++</span>
+            <span class="tech-pill"><span class="dot"></span>Node.js (Admin)</span>
+            <span class="tech-pill"><span class="dot"></span>Java (Admin)</span>
+            <span class="tech-pill"><span class="dot"></span>Python (Admin)</span>
+            <span class="tech-pill"><span class="dot"></span>Go (Admin)</span>
+          </div>
+
+          <div class="tech-note">
+            <strong>Nota:</strong> React, Angular, Vue, React Native, etc.,
+            tienen librerías de enlace mantenidas por la comunidad (ReactFire,
+            AngularFire, Vuefire, React Native Firebase). No son SDKs oficiales
+            de Firebase, pero están ampliamente adoptadas.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== REQUISITOS ========== -->
+    <section class="section" id="requisitos" aria-labelledby="req-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">04 · Primeros pasos</span>
+          <h2 id="req-title">¿Qué necesitas para que funcione?</h2>
+          <p>
+            Firebase es accesible desde el primer minuto. Estos son los
+            requisitos esenciales para empezar.
+          </p>
+        </div>
+
+        <div class="req-grid">
+          <article class="req-card reveal">
+            <h4>Cuenta de Google</h4>
+            <p>
+              Necesitas una cuenta de Google para acceder a la consola de
+              Firebase y crear tu proyecto. Es gratuita.
+            </p>
+          </article>
+
+          <article class="req-card reveal">
+            <h4>Proyecto en Firebase</h4>
+            <p>
+              Crea un proyecto en la
+              <strong>Firebase Console</strong>. Allí registrarás tu app web,
+              iOS o Android y obtendrás las credenciales de configuración.
+            </p>
+          </article>
+
+          <article class="req-card reveal">
+            <h4>SDK o librería cliente</h4>
+            <p>
+              Para web, el SDK oficial de JavaScript. Se instala con
+              <code>npm install firebase</code> o se importa desde CDN. Para
+              móvil, el SDK de iOS, Android o Flutter.
+            </p>
+          </article>
+
+          <article class="req-card reveal req-highlight">
+            <h4>Navegador moderno (Web)</h4>
+            <p>
+              El SDK de JavaScript está pensado para navegadores actuales
+              (Chrome, Firefox, Edge, Safari). Para navegadores muy antiguos
+              necesitarás <em>polyfills</em>.
+            </p>
+          </article>
+
+          <article class="req-card reveal">
+            <h4>Conexión a Internet</h4>
+            <p>
+              Los servicios de Firebase funcionan en la nube. Algunas
+              características, como Firestore, permiten cierto uso offline,
+              pero la sincronización requiere conexión.
+            </p>
+          </article>
+
+          <article class="req-card reveal">
+            <h4>Opcional: Firebase CLI</h4>
+            <p>
+              Para desplegar con Hosting, gestionar Functions o usar emuladores
+              locales, instala la CLI con
+              <code>npm install -g firebase-tools</code>.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>
+        <strong>Firebase</strong> — Backend sin fricción. Hecho con HTML, CSS y
+        JavaScript.
+      </p>
+      <div class="footer-links">
+        <a href="#que-es">¿Qué es?</a>
+        <a href="#que-hacer">Servicios</a>
+        <a href="#tecnologias">Tecnologías</a>
+        <a href="#requisitos">Requisitos</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
